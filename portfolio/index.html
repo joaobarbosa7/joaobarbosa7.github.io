@@ -8,6 +8,7 @@
 body { font-family: system-ui, sans-serif; margin: 0; padding: 40px 16px; background: #f6f7f9; }
 .container { max-width: 700px; margin: 0 auto; }
 h1 { margin-bottom: 20px; }
+.card h2 { margin: 0 0 1px; }
 .card {
   background: #fff;
   border-radius: 14px;
@@ -15,8 +16,20 @@ h1 { margin-bottom: 20px; }
   margin-bottom: 18px;
   box-shadow: 0 8px 25px rgba(0,0,0,.06);
 }
-.card h2 { margin: 0 0 6px; font-size: 18px; }
-.card p { margin: 0 0 12px; color: #555; }
+.card{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card small{
+  display:block;
+  margin: 0 0 8px;
+}
+
+.card .btn{
+  align-self: flex-end; /* botão encostado à direita */
+}
 a.btn {
   display: inline-block;
   text-decoration: none;
@@ -25,7 +38,16 @@ a.btn {
   background: #111;
   color: #fff;
 }
-a.back { display:block; margin-top:20px; color:#2b6cb0; text-decoration:none; }
+a.back{
+  display: block;
+  margin-top: 12px;      /* parecido ao blankPage */
+  color: #2b6cb0;
+  text-decoration: none;
+  font-weight: 600;
+}
+a.back:hover{
+  text-decoration: underline;
+}
 </style>
 </head>
 <body>
@@ -34,29 +56,32 @@ a.back { display:block; margin-top:20px; color:#2b6cb0; text-decoration:none; }
 
 <div class="card">
 <h2>Otica</h2>
-<p>E-commerce desenvolvido com foco em experiência do utilizador e gestão de produtos.</p>
+<p>Online eyewear store prototype built with PHP + Yii2, featuring a structured MVC codebase, user authentication, and a responsive UI.</p>
+<small>PHP · Yii2 · Bootstrap 5</small>
 <a class="btn" href="https://github.com/joaobarbosa7/web-development-project" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <div class="card">
 <h2>Noteblock</h2>
-<p>Aplicação para gestão de notas com persistência de dados e organização por categorias.</p>
-<a class="btn" href="#">Ver Projeto</a>
+<p>A note-taking app built with C# and UWP, using .NET and Entity Framework Core for data persistence. Designed around a simple, structured data model (EER) to keep notes organized and maintainable.</p>
+<small>C# · .NET · UWP</small>
+<a class="btn" href="https://github.com/joaobarbosa7/NoteBlock" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <div class="card">
-<h2>Projeto Final de Curso</h2>
-<p>Solução desenvolvida no âmbito da licenciatura, aplicando arquitetura e boas práticas.</p>
-<a class="btn" href="#">Ver Projeto</a>
+<h2>Kubernetes PVC Security (K3s)</h2>
+<p>Security-focused Kubernetes project to detect, correlate, and respond to suspicious PVC I/O activity in a K3s cluster. Uses Falco runtime signals into Loki, Prometheus/Alertmanager for alerts, and an Alertmanager→Talon bridge to automate actions, with optional API server audit logs for end-to-end traceability.</p>
+<small>Kubernetes (K3s) · Falco · Loki · Prometheus · Alertmanager · YAML</small>
+<a class="btn" href="https://github.com/joaobarbosa7/pvc-security-k3s" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <div class="card">
 <h2>Home-Lab</h2>
-<p>Infraestrutura com Ubuntu Server, Docker, Reverse Proxy e hardening de segurança.</p>
-<a class="btn" href="#">Ver Detalhes</a>
+<p>Infrastructure with Ubuntu Server virtual machine, Docker, Reverse Proxy and security hardening.</p>
+<a class="btn" href="../blankPage.html" target="_blank" rel="noopener">See Project</a>
 </div>
 
-<a class="back" href="/">← Voltar</a>
+<a class="back" href="/">← Back</a>
 
 </div>
 </body>
