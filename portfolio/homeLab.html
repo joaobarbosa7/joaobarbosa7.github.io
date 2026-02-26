@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home Lab</title>
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 40px 16px;
+    background: #f6f7f9;
+  }
+
+  .container{
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  }
+
+  h1 { margin: 0 0 6px; font-size: 22px; }
+  h2 { margin: 18px 0 8px; font-size: 16px; }
+  p  { margin: 0 0 14px; color: #555; line-height: 1.5; }
+
+  ul { margin: 0 0 14px; padding-left: 18px; color: #555; line-height: 1.5; }
+  li { margin: 6px 0; }
+
+  .pill {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #f1f1f1;
+    color: #333;
+    font-size: 12px;
+    margin: 6px 6px 0 0;
+  }
+
+  small { display:block; margin-top: 16px; color:#777; }
+  code  { background:#f1f1f1; padding:2px 6px; border-radius:6px; }
+
+  .back{
+    display: inline-block;
+    margin-top: 12px;
+    color: #2b6cb0;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .back:hover{ text-decoration: underline; }
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Home Lab (Self-Hosted)</h1>
+      <p>
+        I maintain a small home lab to practice real-world Linux and DevOps fundamentals in a controlled environment.
+        The goal is to deploy services, keep exposure minimal, and iterate on reliability and security — while documenting what I learn.
+      </p>
+
+      <div>
+        <span class="pill">Ubuntu Server (VM)</span>
+        <span class="pill">Docker</span>
+        <span class="pill">Nginx</span>
+        <span class="pill">Reverse Proxy</span>
+        <span class="pill">Fail2ban</span>
+      </div>
+
+      <h2>What’s running right now</h2>
+      <ul>
+        <li><strong>Nginx (test service)</strong> — a simple container used for validation and experiments.</li>
+        <li><strong>Portfolio (local test)</strong> — a containerized version used to test routing and deployment changes.</li>
+        <li><strong>Portfolio (public)</strong> — the public version is hosted on <strong>GitHub Pages</strong>.</li>
+      </ul>
+
+      <h2>Reverse proxy</h2>
+      <p>
+        Incoming traffic on <code>port 80</code> is routed to internal services. This reduces the need to expose multiple ports
+        and keeps the external surface smaller.
+      </p>
+
+      <h2>Security (current)</h2>
+      <ul>
+        <li>Reverse proxy to reduce direct exposure of internal services</li>
+        <li><strong>Fail2ban</strong> to mitigate brute-force attempts</li>
+      </ul>
+
+      <h2>Status</h2>
+      <ul>
+        <li>✅ Reverse proxy working and routing to internal services</li>
+        <li>✅ Containers running for testing</li>
+        <li>✅ Public portfolio available on GitHub Pages</li>
+        <li>🚧 Documentation and improvements in progress</li>
+      </ul>
+
+      <h2>Next steps</h2>
+      <ul>
+        <li>Improve documentation (architecture + decisions)</li>
+        <li>Add basic log visibility / monitoring</li>
+        <li>Make updates more repeatable and less manual</li>
+        <li>Continue hardening and tightening server security</li>
+      </ul>
+
+      <small>
+        Note: this lab is a continuous learning project — I update it as I add new services and improve the setup.
+      </small>
+    </div>
+
+    <a class="back" href="/portfolio/">← Back</a>
+  </div>
+</body>
+</html>

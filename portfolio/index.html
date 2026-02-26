@@ -48,6 +48,16 @@ a.back{
 a.back:hover{
   text-decoration: underline;
 }
+.pill {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #f1f1f1;
+    color: #333;
+    font-size: 12px;
+    margin: 6px 6px 0 0;
+  }
+
 </style>
 </head>
 <body>
@@ -57,28 +67,44 @@ a.back:hover{
 <div class="card">
 <h2>Otica</h2>
 <p>Online eyewear store prototype built with PHP + Yii2, featuring a structured MVC codebase, user authentication, and a responsive UI.</p>
-<small>PHP · Yii2 · Bootstrap 5</small>
+<div>
+        <span class="pill">PHP</span>
+        <span class="pill">Yii2</span>
+        <span class="pill">Bootstrap 5</span>
+      </div>
 <a class="btn" href="https://github.com/joaobarbosa7/web-development-project" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <div class="card">
 <h2>Noteblock</h2>
 <p>A note-taking app built with C# and UWP, using .NET and Entity Framework Core for data persistence. Designed around a simple, structured data model (EER) to keep notes organized and maintainable.</p>
-<small>C# · .NET · UWP</small>
+<div>
+        <span class="pill">C#</span>
+        <span class="pill">.NET</span>
+        <span class="pill">UWP</span>
+      </div>
 <a class="btn" href="https://github.com/joaobarbosa7/NoteBlock" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <div class="card">
 <h2>Kubernetes PVC Security (K3s)</h2>
 <p>Security-focused Kubernetes project to detect, correlate, and respond to suspicious PVC I/O activity in a K3s cluster. Uses Falco runtime signals into Loki, Prometheus/Alertmanager for alerts, and an Alertmanager→Talon bridge to automate actions, with optional API server audit logs for end-to-end traceability.</p>
-<small>Kubernetes (K3s) · Falco · Loki · Prometheus · Alertmanager · YAML</small>
+<div>
+        <span class="pill">Kubernetes (K3s)</span>
+        <span class="pill">Falco</span>
+        <span class="pill">Loki</span>
+        <span class="pill">Prometheus</span>
+        <span class="pill">Grafana</span>
+        <span class="pill">AlertManager</span>
+        <span class="pill">YAML</span>
+      </div>
 <a class="btn" href="https://github.com/joaobarbosa7/pvc-security-k3s" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <div class="card">
 <h2>Home-Lab</h2>
 <p>Infrastructure with Ubuntu Server virtual machine, Docker, Reverse Proxy and security hardening.</p>
-<a class="btn" href="../blankPage.html" target="_blank" rel="noopener">See Project</a>
+<a class="btn" href="homeLab.html" target="_blank" rel="noopener">See Project</a>
 </div>
 
 <a class="back" href="/">← Back</a>
