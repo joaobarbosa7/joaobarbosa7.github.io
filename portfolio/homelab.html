@@ -4,12 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Home Lab</title>
+  <link rel="stylesheet" href="../theme.css">
 <style>
   body {
     font-family: system-ui, sans-serif;
     margin: 0;
     padding: 40px 16px;
-    background: #f6f7f9;
+    background: var(--bg); color: var(--text);
   }
 
   .container{
@@ -18,36 +19,36 @@
   }
 
   .card {
-    background: #fff;
+    background: var(--card);
     border-radius: 14px;
     padding: 22px;
-    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    box-shadow: 0 10px 30px var(--shadow);
   }
 
-  h1 { margin: 0 0 6px; font-size: 22px; }
+  h1 { margin: 0 0 6px; font-size: 22px; overflow: hidden; }
   h2 { margin: 18px 0 8px; font-size: 16px; }
-  p  { margin: 0 0 14px; color: #555; line-height: 1.5; }
+  p  { margin: 0 0 14px; color: var(--muted); line-height: 1.5; }
 
-  ul { margin: 0 0 14px; padding-left: 18px; color: #555; line-height: 1.5; }
+  ul { margin: 0 0 14px; padding-left: 18px; color: var(--muted); line-height: 1.5; }
   li { margin: 6px 0; }
 
   .pill {
+    background: var(--pill);
+    color: var(--pill-text);
     display: inline-block;
     padding: 6px 10px;
     border-radius: 999px;
-    background: #f1f1f1;
-    color: #333;
     font-size: 12px;
     margin: 6px 6px 0 0;
   }
 
-  small { display:block; margin-top: 16px; color:#777; }
-  code  { background:#f1f1f1; padding:2px 6px; border-radius:6px; }
+  small { display:block; margin-top: 16px; color: var(--muted); }
+  code  { background: var(--code-bg); color: var(--text); padding:2px 6px; border-radius:6px; }
 
   .back{
     display: inline-block;
     margin-top: 12px;
-    color: #2b6cb0;
+    color: var(--link);
     text-decoration: none;
     font-weight: 600;
   }
@@ -58,6 +59,7 @@
 <body>
   <div class="container">
     <div class="card">
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle theme">🌙</button>
       <h1>Home Lab (Self-Hosted)</h1>
       <p>
         I maintain a small home lab to practice real-world Linux and DevOps fundamentals in a controlled environment.
@@ -112,7 +114,8 @@
       </small>
     </div>
 
-    <a class="back" href="/portfolio/">← Back</a>
+    <a class="back" href="portfolio.html">← Back</a>
   </div>
+  <script src="../theme.js"></script>
 </body>
 </html>

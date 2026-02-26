@@ -4,17 +4,18 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Portfolio • João Barbosa</title>
+<link rel="stylesheet" href="../theme.css">
 <style>
-body { font-family: system-ui, sans-serif; margin: 0; padding: 40px 16px; background: #f6f7f9; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 40px 16px; background: var(--bg); color: var(--text); }
 .container { max-width: 700px; margin: 0 auto; }
-h1 { margin-bottom: 20px; }
+h1 { margin-bottom: 20px; overflow: hidden; }
 .card h2 { margin: 0 0 1px; }
 .card {
-  background: #fff;
+  background: var(--card);
   border-radius: 14px;
   padding: 18px;
   margin-bottom: 18px;
-  box-shadow: 0 8px 25px rgba(0,0,0,.06);
+  box-shadow: 0 8px 25px var(--shadow);
 }
 .card{
   display: flex;
@@ -35,13 +36,13 @@ a.btn {
   text-decoration: none;
   padding: 8px 12px;
   border-radius: 10px;
-  background: #111;
-  color: #fff;
+  background: var(--btn-bg);
+  color: var(--btn-text);
 }
 a.back{
   display: block;
   margin-top: 12px;      /* parecido ao blankPage */
-  color: #2b6cb0;
+  color: var(--link);
   text-decoration: none;
   font-weight: 600;
 }
@@ -52,8 +53,8 @@ a.back:hover{
     display: inline-block;
     padding: 6px 10px;
     border-radius: 999px;
-    background: #f1f1f1;
-    color: #333;
+    background: var(--pill);
+    color: var(--pill-text);
     font-size: 12px;
     margin: 6px 6px 0 0;
   }
@@ -62,7 +63,7 @@ a.back:hover{
 </head>
 <body>
 <div class="container">
-<h1>Portfolio</h1>
+<h1>Portfolio <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle theme">🌙</button></h1>
 
 <div class="card">
 <h2>Otica</h2>
@@ -104,11 +105,12 @@ a.back:hover{
 <div class="card">
 <h2>Home-Lab</h2>
 <p>Infrastructure with Ubuntu Server virtual machine, Docker, Reverse Proxy and security hardening.</p>
-<a class="btn" href="homeLab.html" target="_blank" rel="noopener">See Project</a>
+<a class="btn" href="homelab.html" target="_blank" rel="noopener">See Project</a>
 </div>
 
-<a class="back" href="/">← Back</a>
+<a class="back" href="../index.html">← Back</a>
 
 </div>
+  <script src="../theme.js"></script>
 </body>
 </html>
